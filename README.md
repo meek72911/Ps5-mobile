@@ -1,5 +1,7 @@
 # MobilePlay
 
+**30-second version.** Native PS5 Remote Play for Android and iPad. Kotlin, Jetpack Compose, C++/JNI, and SwiftUI on the Chiaki engine. CI builds the APK and an unsigned IPA. Your own console, same network. No emulation and no cloud play.
+
 MobilePlay is an unofficial, open-source **PS5 Remote Play client for Android and iPad**. It streams video and audio from your own PS5 and sends back input from touch controls or a compatible gamepad. Both apps use the native Chiaki Remote Play engine.
 
 ## Download
